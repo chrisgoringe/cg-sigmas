@@ -6,6 +6,9 @@ They can be found under `quicknodes/sigmas`.
 
 ## Version history
 
+*Update - /01/2026*
+- added page of shapes [link](images/shapes/shapes.md)
+
 *Update - 12/12/2025*
 - added UpstepSamplerWrap and SamplerSwitcherWrap nodes
 - added some discussion of problems as low noise with some model/samplers
